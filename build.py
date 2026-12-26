@@ -1,4 +1,4 @@
-# Writes the three pages: python3 build.py
+# Writes the four pages: python3 build.py
 ISSUES = "https://github.com/DieSmasha/nominal-app/issues"
 def page(name, title, desc, body):
     open(name, "w").write(f"""<!doctype html>
@@ -96,5 +96,21 @@ page("privacy.html", "Nominal privacy policy", "What Nominal does with your data
 <p>Nominal is not aimed at children.</p>
 <h2>Changes and questions</h2>
 <p>Changes to this policy will be posted here with a new date. Ask questions on the <a href="{ISSUES}">public issue page</a>.</p>
+</div>
+""")
+
+page("phone.html", "Nominal for your phone", "Get the Nominal app for iPhone or Android.", f"""
+<div class="doc">
+<h1>Nominal for your phone</h1>
+<p class="soon">The iPhone and Android apps are in early testing. They will be here as soon as they are in the App Store and on Google Play.</p>
+<h2>When you have the app</h2>
+<ol>
+<li>On the computer, click <b>I have the app</b>. Nominal shows a second code.</li>
+<li>On the phone, open Nominal and tap <b>Scan to add</b>.</li>
+<li>Point the phone at the code. The computer tells you when it is connected.</li>
+</ol>
+<p>Closed the window? On the computer, open Settings, then Remote, and click Set up a phone.</p>
+<h2>It does not connect</h2>
+<p>Put the phone on the same Wi-Fi as the computer, then see <a href="support.html">Support</a>.</p>
 </div>
 """)
