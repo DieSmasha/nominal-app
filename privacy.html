@@ -16,17 +16,21 @@
 <div class="doc">
 <h1>Privacy policy</h1>
 <p>Effective December 26, 2026</p>
-<p>Nominal does not send your data to its developer. It has no account, no ads, no analytics, and no server run by the developer.</p>
+<p>Nominal has no account, no ads and no analytics. The only thing that passes through a server run by its developer is phone alerts, and they are encrypted so the developer cannot read them.</p>
 <h2>What stays on your devices</h2>
 <p>Nominal reads information about your computer, such as processor use, running apps, temperatures, network connections, and file names and sizes. It keeps this on that computer. Your phone stores the list of computers you paired. It protects their pairing keys with the iPhone's Keychain or Android's Keystore.</p>
 <h2>What moves between your devices</h2>
 <p>A paired phone connects directly to your computer over an encrypted connection. The computer sends the information you look at, including pictures of its screen if you allowed that. The phone sends its device name and your commands.</p>
+<h2>Phone alerts</h2>
+<p>If you allow notifications in the iPhone app, your computers can send alerts to it while it is closed. The computer encrypts each alert with a key that only it and your phone have. It then goes through Nominal's push service and Apple's notification service to your phone, which decrypts it. Neither service can read what it says or the name of the computer it came from.</p>
+<p>To pass an alert on, the push service handles your phone's notification address from Apple, your computer's internet address and the time. It does not save or log them. It runs on Cloudflare, which handles the same information under <a href="https://www.cloudflare.com/privacypolicy/">its own privacy policy</a>.</p>
+<p>You can turn this off on each computer in Settings, under Phone push, or by turning off notifications in the iPhone app.</p>
 <h2>Camera and local network</h2>
 <p>The phone app uses the camera only to scan a pairing code, and saves no pictures. The apps use your network to find and connect to your own computers.</p>
 <h2>Checking for updates</h2>
 <p>The computer app downloaded from this website asks GitHub once a day for the newest version number. It sends nothing about your computer, but GitHub can see your internet address, as with any download. You can turn this off in Settings. Copies from an app store are updated by the store instead.</p>
 <h2>Services you turn on</h2>
-<p>If you set up phone push, alert text passes through Apple's notification service. If you set up a webhook or ntfy, alert text goes to the address you entered. Those services have their own privacy policies.</p>
+<p>If you set up phone push with your own Apple key, alert text goes straight from your computer to Apple's notification service. If you set up a webhook or ntfy, alert text goes to the address you entered. Those services have their own privacy policies.</p>
 <h2>Deleting your data</h2>
 <p>Remove a computer in the phone app to erase its pairing from the phone. Uninstalling the phone app removes its settings. On a computer, delete Nominal's data folder to erase its history and pairing identity.</p>
 <h2>This website</h2>
